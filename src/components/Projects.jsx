@@ -58,7 +58,7 @@ const projects = [
       "Lead capture",
       "Google Sheets integration",
     ],
-    liveUrl: "",
+    liveUrl: "https://lead-generation-chatbot.netlify.app/",
     githubUrl: "",
   },
 
@@ -101,7 +101,7 @@ const projects = [
       "Mobile-friendly layouts",
       "Student acquisition focused UI",
     ],
-    liveUrl: "",
+    liveUrl: "https://niyogiias.com/",
     githubUrl: "",
   },
 
