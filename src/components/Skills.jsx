@@ -1,58 +1,195 @@
 import { motion } from "framer-motion";
 import {
-  SiReact,
-  SiJavascript,
-  SiHtml5,
-  SiTailwindcss,
-  SiBootstrap,
-  SiGit,
-  SiGithub,
-  SiVercel,
-  SiNetlify,
-} from "react-icons/si";
-import { FiCode, FiDatabase, FiLayers, FiTool } from "react-icons/fi";
+  FiCode,
+  FiDatabase,
+  FiLayers,
+  FiTool,
+  FiServer,
+  FiLock,
+  FiGitBranch,
+  FiGithub,
+  FiMonitor,
+  FiCloud,
+  FiGlobe,
+  FiSettings,
+} from "react-icons/fi";
 
 const skillGroups = [
   {
     title: "Frontend",
-    description: "Building responsive and component-based interfaces.",
+    description:
+      "Building responsive and component-based web applications.",
     icon: <FiCode />,
     skills: [
-      { name: "React.js", icon: <SiReact /> },
-      { name: "JavaScript", icon: <SiJavascript /> },
-      { name: "HTML5", icon: <SiHtml5 /> },
-      { name: "CSS3", icon: <FiCode /> },
+      {
+        name: "React.js",
+        icon: <FiCode />,
+      },
+      {
+        name: "JavaScript ES6+",
+        icon: <FiCode />,
+      },
+      {
+        name: "HTML5",
+        icon: <FiCode />,
+      },
+      {
+        name: "CSS3",
+        icon: <FiCode />,
+      },
+      {
+        name: "Vite",
+        icon: <FiSettings />,
+      },
+      {
+        name: "React Router",
+        icon: <FiGlobe />,
+      },
     ],
   },
+
   {
-    title: "Styling",
-    description: "Creating clean, responsive and consistent UI.",
+    title: "Styling & UI",
+    description:
+      "Creating clean, responsive and user-focused interfaces.",
     icon: <FiLayers />,
     skills: [
-      { name: "Tailwind CSS", icon: <SiTailwindcss /> },
-      { name: "Bootstrap", icon: <SiBootstrap /> },
+      {
+        name: "Tailwind CSS",
+        icon: <FiLayers />,
+      },
+      {
+        name: "Bootstrap",
+        icon: <FiLayers />,
+      },
+      {
+        name: "Responsive Design",
+        icon: <FiMonitor />,
+      },
+      {
+        name: "Cross-Browser Compatibility",
+        icon: <FiGlobe />,
+      },
     ],
   },
+
+  {
+    title: "Backend & Database",
+    description:
+      "Working with server-side technologies, APIs and databases.",
+    icon: <FiServer />,
+    skills: [
+      {
+        name: "Node.js",
+        icon: <FiServer />,
+      },
+      {
+        name: "Express.js",
+        icon: <FiServer />,
+      },
+      {
+        name: "REST APIs",
+        icon: <FiGlobe />,
+      },
+      {
+        name: "MongoDB",
+        icon: <FiDatabase />,
+      },
+      {
+        name: "Mongoose",
+        icon: <FiDatabase />,
+      },
+    ],
+  },
+
   {
     title: "Tools & Deployment",
-    description: "Managing code and deploying web applications.",
+    description:
+      "Managing source code, development workflows and deployments.",
     icon: <FiTool />,
     skills: [
-      { name: "Git", icon: <SiGit /> },
-      { name: "GitHub", icon: <SiGithub /> },
-      { name: "Vercel", icon: <SiVercel /> },
-      { name: "Netlify", icon: <SiNetlify /> },
+      {
+        name: "Git",
+        icon: <FiGitBranch />,
+      },
+      {
+        name: "GitHub",
+        icon: <FiGithub />,
+      },
+      {
+        name: "VS Code",
+        icon: <FiCode />,
+      },
+      {
+        name: "Vercel",
+        icon: <FiCloud />,
+      },
+      {
+        name: "Netlify",
+        icon: <FiCloud />,
+      },
+      {
+        name: "Render",
+        icon: <FiCloud />,
+      },
+      {
+        name: "Cloudinary",
+        icon: <FiCloud />,
+      },
     ],
   },
+
   {
-    title: "APIs & Concepts",
-    description: "Connecting applications with real-world services.",
+    title: "APIs & Integration",
+    description:
+      "Connecting applications with external services and data sources.",
     icon: <FiDatabase />,
     skills: [
-      { name: "REST APIs", icon: <FiDatabase /> },
-      { name: "Google Sheets API", icon: <FiDatabase /> },
-      { name: "Responsive Design", icon: <FiLayers /> },
-      { name: "Component Architecture", icon: <FiCode /> },
+      {
+        name: "Google Sheets API",
+        icon: <FiDatabase />,
+      },
+      {
+        name: "API Data Handling",
+        icon: <FiDatabase />,
+      },
+      {
+        name: "Lead Capture",
+        icon: <FiLayers />,
+      },
+    ],
+  },
+
+  {
+    title: "Development Concepts",
+    description:
+      "Applying reusable architecture, state management and secure workflows.",
+    icon: <FiSettings />,
+    skills: [
+      {
+        name: "Component-Based Architecture",
+        icon: <FiCode />,
+      },
+      {
+        name: "Context API",
+        icon: <FiLayers />,
+      },
+      {
+        name: "State Management",
+        icon: <FiLayers />,
+      },
+      {
+        name: "Form Handling",
+        icon: <FiCode />,
+      },
+      {
+        name: "Authentication",
+        icon: <FiLock />,
+      },
+      {
+        name: "JWT",
+        icon: <FiLock />,
+      },
     ],
   },
 ];
@@ -61,11 +198,14 @@ const Skills = () => {
   return (
     <section
       id="skills"
-      className=" scroll-mt-24relative overflow-hidden bg-slate-950 px-6 py-24 sm:py-32"
+      className="relative scroll-mt-24 overflow-hidden bg-slate-950 px-6 py-24 sm:py-32"
     >
       <div className="mx-auto max-w-7xl lg:px-8">
 
-        {/* Heading */}
+        {/* =========================
+            SECTION HEADING
+        ========================== */}
+
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -85,12 +225,16 @@ const Skills = () => {
           </h2>
 
           <p className="mt-5 max-w-2xl text-base leading-7 text-slate-400">
-            A practical stack focused on frontend development,
-            responsive interfaces, APIs and modern deployment workflows.
+            A practical development stack covering frontend development,
+            responsive UI, backend technologies, APIs, databases and modern
+            deployment workflows.
           </p>
         </motion.div>
 
-        {/* Skill Groups */}
+        {/* =========================
+            SKILL GROUPS
+        ========================== */}
+
         <div className="grid gap-5 md:grid-cols-2">
           {skillGroups.map((group, index) => (
             <motion.div
@@ -104,7 +248,11 @@ const Skills = () => {
               }}
               className="group rounded-3xl border border-white/10 bg-white/[0.03] p-6 transition-all duration-300 hover:border-cyan-400/20 hover:bg-white/[0.05] sm:p-7"
             >
-              {/* Card Header */}
+
+              {/* =========================
+                  CARD HEADER
+              ========================== */}
+
               <div className="flex items-start gap-4">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-cyan-400/20 bg-cyan-400/10 text-xl text-cyan-400">
                   {group.icon}
@@ -121,12 +269,15 @@ const Skills = () => {
                 </div>
               </div>
 
-              {/* Skills */}
+              {/* =========================
+                  SKILLS
+              ========================== */}
+
               <div className="mt-6 flex flex-wrap gap-3">
                 {group.skills.map((skill) => (
                   <div
                     key={skill.name}
-                    className="flex items-center gap-2 rounded-xl border border-white/10 bg-slate-900/70 px-3.5 py-2.5 text-sm text-slate-300 transition-all duration-300 hover:border-cyan-400/30 hover:text-white"
+                    className="flex items-center gap-2 rounded-xl border border-white/10 bg-slate-900/70 px-3.5 py-2.5 text-sm text-slate-300 transition-all duration-300 hover:border-cyan-400/30 hover:bg-slate-900 hover:text-white"
                   >
                     <span className="text-base text-cyan-400">
                       {skill.icon}
@@ -140,7 +291,10 @@ const Skills = () => {
           ))}
         </div>
 
-        {/* Bottom Statement */}
+        {/* =========================
+            BOTTOM STATEMENT
+        ========================== */}
+
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -153,9 +307,10 @@ const Skills = () => {
             <span className="text-slate-300">
               responsive, maintainable and user-focused
             </span>{" "}
-            web experiences.
+            web experiences with modern frontend and full-stack technologies.
           </p>
         </motion.div>
+
       </div>
     </section>
   );

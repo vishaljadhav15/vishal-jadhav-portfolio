@@ -16,21 +16,23 @@ const experiences = [
     role: "Frontend Developer",
     period: "Nov 2025 — Apr 2026",
     type: "Professional Experience",
+
     description:
-      "Worked on frontend development and redesign initiatives for EdTech platforms, focusing on responsive interfaces, landing pages, lead generation and API integrations.",
+      "Worked on frontend development and redesign initiatives for EdTech platforms, building responsive interfaces, marketing landing pages, lead-generation systems and API integrations.",
+
     icon: <FiBriefcase />,
 
     projects: [
       {
         name: "Niyogi IAS",
         description:
-          "Frontend development and redesign work for an education platform focused on UPSC and competitive examination preparation.",
+          "Frontend development and redesign work for an EdTech platform focused on UPSC and competitive examination preparation.",
         url: "https://niyogiias.com/",
       },
       {
         name: "Preparation Easy",
         description:
-          "Frontend development work for an Olympiad preparation platform with course content, learning resources and student-focused interfaces.",
+          "Frontend development work for an education platform focused on Olympiad preparation and student learning resources.",
         url: "https://preparationeasy.com/",
       },
     ],
@@ -38,40 +40,48 @@ const experiences = [
     highlights: [
       {
         icon: <FiMonitor />,
-        title: "EdTech Platform Redesign",
-        text: "Redesigned major user-facing sections and improved responsive layouts.",
+        title: "EdTech Interface Redesign",
+        text: "Redesigned user-facing interfaces and developed responsive layouts for EdTech platforms.",
       },
       {
         icon: <FiZap />,
-        title: "Lead Generation",
-        text: "Built responsive landing pages for marketing campaigns and student acquisition funnels.",
+        title: "Marketing Landing Pages",
+        text: "Built responsive Tailwind CSS landing pages for marketing campaigns and student acquisition.",
       },
       {
         icon: <FiCode />,
         title: "Lead Generation Chatbot",
-        text: "Developed a standalone chatbot using JavaScript and Tailwind CSS with typing animations and quick-action workflows.",
+        text: "Developed a standalone chatbot using JavaScript and Tailwind CSS with typing animations, quick actions and structured lead capture.",
       },
       {
         icon: <FiDatabase />,
-        title: "API Integration",
-        text: "Integrated Google Sheets API for automated lead collection and data synchronization.",
+        title: "Google Sheets API",
+        text: "Integrated Google Sheets API for automated lead collection and structured data handling.",
       },
       {
         icon: <FiGitBranch />,
         title: "Git & Deployment",
-        text: "Collaborated with developers using Git-based workflows and participated in production deployments.",
+        text: "Worked with Git-based development workflows and participated in production deployments.",
       },
+    ],
+
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "Google Sheets API",
+      "Git",
     ],
   },
 
   {
-    company: "Freelance Projects",
-    role: "Freelance Frontend Developer",
-    period: "3 Months",
-    type: "Freelance",
+    company: "Client Website Projects",
+    role: "Frontend Developer",
+    period: "Freelance Projects",
+    type: "Client Projects",
 
     description:
-      "Designed and developed responsive frontend interfaces for multiple client websites while working directly with clients to translate requirements into production-ready web experiences.",
+      "Designed and developed responsive, mobile-friendly websites for client projects, focusing on clean interfaces, cross-browser compatibility and practical frontend implementation.",
 
     icon: <FiCode />,
 
@@ -79,44 +89,46 @@ const experiences = [
       {
         name: "Rohit Tilak",
         description:
-          "Responsive client website developed as part of freelance frontend work.",
+          "Responsive client website developed as part of frontend project work.",
         url: "https://rohittilak.com/",
       },
       {
         name: "Sanjay Developers",
         description:
-          "Real-estate focused client website developed as part of freelance frontend work.",
+          "Real-estate focused client website developed with responsive frontend implementation.",
         url: "https://sanjaydevelopers.in/",
-      },
-      {
-        name: "CasaRon",
-        description:
-          "Client website developed as part of freelance frontend work.",
-        url: "https://casaron.in/",
       },
     ],
 
     highlights: [
       {
         icon: <FiMonitor />,
-        title: "Responsive Interfaces",
-        text: "Built user-friendly interfaces optimized for desktop and mobile devices.",
+        title: "Responsive Web Design",
+        text: "Built mobile-friendly interfaces that adapt across desktop, tablet and mobile screen sizes.",
       },
       {
         icon: <FiBriefcase />,
-        title: "Client Projects",
-        text: "Worked directly with clients to convert requirements into production-ready frontend experiences.",
+        title: "Client Requirements",
+        text: "Translated project requirements into clean and user-focused frontend experiences.",
       },
       {
         icon: <FiZap />,
-        title: "Performance",
-        text: "Focused on cross-browser compatibility and frontend performance.",
+        title: "Cross-Browser Compatibility",
+        text: "Focused on consistent frontend behavior and usability across modern browsers.",
       },
       {
         icon: <FiCode />,
-        title: "Production Delivery",
-        text: "Delivered clean, maintainable and user-friendly frontend implementations.",
+        title: "Frontend Development",
+        text: "Implemented maintainable frontend interfaces with a focus on usability and responsive design.",
       },
+    ],
+
+    technologies: [
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Responsive Design",
+      "Git",
     ],
   },
 ];
@@ -152,8 +164,9 @@ const Experience = () => {
           </h2>
 
           <p className="mt-5 max-w-2xl text-base leading-7 text-slate-400">
-            My experience across professional frontend development and
-            freelance projects, with a focus on practical web development.
+            My professional and project experience spans frontend development,
+            EdTech platforms, responsive websites, lead-generation systems and
+            API integrations.
           </p>
         </motion.div>
 
@@ -229,7 +242,7 @@ const Experience = () => {
                         </p>
 
                         <p className="mt-1 text-sm text-slate-600">
-                          Websites I worked on during this experience
+                          Websites and frontend projects I worked on
                         </p>
                       </div>
                     </div>
@@ -249,6 +262,7 @@ const Experience = () => {
                           rel="noreferrer"
                           className="group relative overflow-hidden rounded-2xl border border-white/10 bg-slate-950/60 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/30 hover:bg-slate-950"
                         >
+
                           {/* Browser Preview */}
                           <div className="relative h-32 overflow-hidden border-b border-white/10 bg-gradient-to-br from-cyan-400/[0.08] via-blue-500/[0.04] to-transparent">
 
@@ -319,7 +333,7 @@ const Experience = () => {
                   </div>
 
                   {/* =========================
-                      HIGHLIGHTS
+                      RESPONSIBILITIES
                   ========================== */}
 
                   <div className="mt-10">
@@ -362,22 +376,7 @@ const Experience = () => {
                       Technologies:
                     </span>
 
-                    {(index === 0
-                      ? [
-                          "React.js",
-                          "JavaScript",
-                          "Tailwind CSS",
-                          "Google Sheets API",
-                          "Git",
-                        ]
-                      : [
-                          "JavaScript",
-                          "HTML5",
-                          "CSS3",
-                          "Responsive Design",
-                          "Git",
-                        ]
-                    ).map((tech) => (
+                    {experience.technologies.map((tech) => (
                       <span
                         key={tech}
                         className="rounded-lg border border-white/10 bg-white/[0.03] px-3 py-1.5 text-xs text-slate-400"
@@ -403,8 +402,8 @@ const Experience = () => {
           className="mt-16 rounded-2xl border border-cyan-400/10 bg-cyan-400/[0.03] p-6"
         >
           <p className="text-center text-sm leading-6 text-slate-500">
-            Focused on building practical products with clean interfaces,
-            responsive design and maintainable frontend code.
+            Focused on building responsive interfaces, practical web
+            applications, API integrations and maintainable frontend code.
           </p>
         </motion.div>
 

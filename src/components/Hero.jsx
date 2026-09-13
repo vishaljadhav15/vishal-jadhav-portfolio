@@ -11,7 +11,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className=" scroll-mt-24 relative flex min-h-screen items-center overflow-hidden bg-slate-950 px-6 pt-24"
+      className="relative flex min-h-screen scroll-mt-24 items-center overflow-hidden bg-slate-950 px-6 pt-24"
     >
       {/* Background Glow */}
       <div className="pointer-events-none absolute left-1/4 top-1/4 h-72 w-72 rounded-full bg-cyan-500/10 blur-3xl" />
@@ -60,11 +60,12 @@ const Hero = () => {
           <div className="mt-6 text-2xl font-semibold text-slate-200 sm:text-3xl">
             <TypeAnimation
               sequence={[
-                "Frontend Developer",
-                2000,
                 "React.js Developer",
                 2000,
-               
+                "Frontend Developer",
+                2000,
+                "MERN Stack Developer",
+                2000,
               ]}
               wrapper="span"
               speed={50}
@@ -74,9 +75,10 @@ const Hero = () => {
 
           {/* Description */}
           <p className="mt-6 max-w-2xl text-base leading-7 text-slate-400 sm:text-lg">
-            I build responsive, modern web applications and user-focused
-            digital experiences using React, JavaScript, Tailwind CSS and
-            API integrations.
+            I build responsive, component-based web applications using
+            React.js, JavaScript, Tailwind CSS and the MERN stack, with
+            experience in REST APIs, authentication, state management and
+            real-world web projects.
           </p>
 
           {/* Buttons */}
@@ -112,7 +114,7 @@ const Hero = () => {
             </a>
 
             <a
-              href="https://linkedin.com/in/vishal-jadhav-4074112b6"
+              href="https://linkedin.com/in/vishal-jadhav-11vrj"
               target="_blank"
               rel="noreferrer"
               className="text-slate-500 transition-colors hover:text-cyan-400"
@@ -162,20 +164,26 @@ const Hero = () => {
 
               <p className="pl-5">
                 <span className="text-blue-400">name:</span>{" "}
-                <span className="text-emerald-300">"Vishal Jadhav"</span>,
-              </p>
-
-              <p className="pl-5">
-                <span className="text-blue-400">role:</span>{" "}
                 <span className="text-emerald-300">
-                  "Frontend Developer"
+                  "Vishal Jadhav"
                 </span>
                 ,
               </p>
 
               <p className="pl-5">
-                <span className="text-blue-400">experience:</span>{" "}
-                <span className="text-orange-300">"6+ months"</span>,
+                <span className="text-blue-400">role:</span>{" "}
+                <span className="text-emerald-300">
+                  "React.js Developer"
+                </span>
+                ,
+              </p>
+
+              <p className="pl-5">
+                <span className="text-blue-400">focus:</span>{" "}
+                <span className="text-emerald-300">
+                  "Frontend Development"
+                </span>
+                ,
               </p>
 
               <p className="pl-5">
@@ -184,7 +192,7 @@ const Hero = () => {
               </p>
 
               <p className="pl-10 text-emerald-300">
-                "React",
+                "React.js",
               </p>
 
               <p className="pl-10 text-emerald-300">
@@ -192,7 +200,11 @@ const Hero = () => {
               </p>
 
               <p className="pl-10 text-emerald-300">
-                "Tailwind CSS",
+                "Node.js",
+              </p>
+
+              <p className="pl-10 text-emerald-300">
+                "MongoDB",
               </p>
 
               <p className="pl-10 text-emerald-300">
@@ -232,6 +244,7 @@ const Hero = () => {
             className="absolute -bottom-6 -left-8 rounded-2xl border border-white/10 bg-slate-900/90 px-5 py-4 shadow-xl backdrop-blur-xl"
           >
             <p className="text-xs text-slate-500">Currently building</p>
+
             <p className="mt-1 text-sm font-semibold text-white">
               React Applications
             </p>

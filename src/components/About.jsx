@@ -10,10 +10,9 @@ const About = () => {
   return (
     <section
       id="about"
-      className=" scroll-mt-24 relative overflow-hidden bg-slate-950 px-6 py-24 sm:py-32"
+      className="relative scroll-mt-24 overflow-hidden bg-slate-950 px-6 py-24 sm:py-32"
     >
       <div className="mx-auto max-w-7xl lg:px-8">
-
         {/* Section Heading */}
         <motion.div
           initial={{ opacity: 0, y: 25 }}
@@ -36,7 +35,6 @@ const About = () => {
 
         {/* Main Content */}
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
-
           {/* Left Visual */}
           <motion.div
             initial={{ opacity: 0, x: -40 }}
@@ -46,9 +44,7 @@ const About = () => {
             className="relative"
           >
             <div className="relative mx-auto aspect-square max-w-md overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-cyan-400/10 via-blue-500/5 to-transparent p-1">
-              
               <div className="flex h-full w-full items-center justify-center rounded-[22px] bg-slate-900">
-
                 {/* Developer Initial */}
                 <div className="relative flex h-52 w-52 items-center justify-center rounded-full border border-cyan-400/20 bg-cyan-400/5">
                   <div className="absolute inset-4 rounded-full border border-blue-400/10" />
@@ -57,7 +53,6 @@ const About = () => {
                     VJ
                   </span>
                 </div>
-
               </div>
 
               {/* Floating Label */}
@@ -91,23 +86,22 @@ const About = () => {
             <p className="text-lg leading-8 text-slate-400">
               I'm a{" "}
               <span className="font-medium text-white">
-                Frontend Developer
+                React.js Developer
               </span>{" "}
-              with hands-on experience building responsive web applications,
-              landing pages, lead-generation systems, and workflow
-              automation tools.
+              with professional and project experience building responsive,
+              component-based web applications using React.js, JavaScript and
+              the MERN stack.
             </p>
 
             <p className="mt-5 text-base leading-7 text-slate-500">
-              My experience includes working on EdTech platforms,
-              developing responsive user interfaces, integrating APIs,
-              building chatbot-based lead capture systems, and collaborating
-              with developers through Git-based workflows.
+              My experience includes working on EdTech interfaces,
+              responsive landing pages, lead-generation systems and REST API
+              integrations. I also work with authentication, state management,
+              responsive UI development and Git-based development workflows.
             </p>
 
             {/* Highlights */}
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
-
               {/* Card 1 */}
               <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 transition-all duration-300 hover:border-cyan-400/20 hover:bg-white/[0.05]">
                 <FiCode className="text-2xl text-cyan-400" />
@@ -117,7 +111,7 @@ const About = () => {
                 </h3>
 
                 <p className="mt-2 text-sm leading-6 text-slate-500">
-                  React, JavaScript & responsive UI
+                  React.js, JavaScript & responsive UI
                 </p>
               </div>
 
@@ -126,11 +120,11 @@ const About = () => {
                 <FiLayers className="text-2xl text-cyan-400" />
 
                 <h3 className="mt-4 font-semibold text-white">
-                  UI Development
+                  Full-Stack
                 </h3>
 
                 <p className="mt-2 text-sm leading-6 text-slate-500">
-                  Clean & user-focused interfaces
+                  Node.js, Express.js & MongoDB
                 </p>
               </div>
 
@@ -139,14 +133,13 @@ const About = () => {
                 <FiZap className="text-2xl text-cyan-400" />
 
                 <h3 className="mt-4 font-semibold text-white">
-                  Automation
+                  API & Integration
                 </h3>
 
                 <p className="mt-2 text-sm leading-6 text-slate-500">
-                  APIs & lead-generation workflows
+                  REST APIs & Google Sheets API
                 </p>
               </div>
-
             </div>
 
             {/* Resume Link */}
@@ -160,7 +153,6 @@ const About = () => {
                 <FiArrowUpRight className="transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1" />
               </a>
             </div>
-
           </motion.div>
         </div>
       </div>
